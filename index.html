@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rentrée Scolaire 2026–2027 | Maroc</title>
+
+    <meta
+        name="description"
+        content="Préparez votre rentrée scolaire 2026–2027 au Maroc : organisation, calendrier, révisions, objectifs et conseils."
+    >
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="logo">
+        <div class="logo-icon">📚</div>
+
+        <div>
+            <h1>Rentrée<br><span>Scolaire</span></h1>
+            <small>2026–2027</small>
+        </div>
+    </div>
+
+    <nav class="navbar">
+
+        <a href="#accueil" class="active">Accueil</a>
+
+        <a href="#preparer">
+            Préparer ma rentrée
+        </a>
+
+        <a href="#calendrier">
+            Calendrier scolaire
+        </a>
+
+        <a href="#revision">
+            Révision
+        </a>
+
+        <a href="#objectifs">
+            Mes objectifs
+        </a>
+
+        <a href="#conseils">
+            Conseils
+        </a>
+
+    </nav>
+
+    <button class="student-btn" onclick="openStudentSpace()">
+        👤 Espace élève
+    </button>
+
+    <button class="menu-btn" onclick="toggleMenu()">
+        ☰
+    </button>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="accueil">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <div class="morocco-badge">
+            🇲🇦
+        </div>
+
+        <h2>
+            Bonne rentrée
+            <span>scolaire !</span>
+        </h2>
+
+        <h3>
+            Année scolaire
+            <strong>2026–2027</strong>
+        </h3>
+
+        <p>
+            Une nouvelle année, de nouveaux défis,
+            de nouvelles réussites.
+        </p>
+
+        <button
+            class="main-btn"
+            onclick="scrollToSection('preparer')"
+        >
+            🎒 Préparer ma rentrée
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= QUICK NAVIGATION ================= -->
+
+<section class="quick-section">
+
+    <div class="quick-card">
+
+        <div class="quick-icon green">
+            🎒
+        </div>
+
+        <div>
+            <h3>Bien préparer</h3>
+            <p>ma rentrée</p>
+        </div>
+
+    </div>
+
+
+    <div class="quick-card">
+
+        <div class="quick-icon red">
+            📅
+        </div>
+
+        <div>
+            <h3>Calendrier</h3>
+            <p>scolaire</p>
+        </div>
+
+    </div>
+
+
+    <div class="quick-card">
+
+        <div class="quick-icon blue">
+            📖
+        </div>
+
+        <div>
+            <h3>Réviser et</h3>
+            <p>s'entraîner</p>
+        </div>
+
+    </div>
+
+
+    <div class="quick-card">
+
+        <div class="quick-icon yellow">
+            🎯
+        </div>
+
+        <div>
+            <h3>Atteindre</h3>
+            <p>mes objectifs</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PREPARER ================= -->
+
+<section class="section" id="preparer">
+
+    <div class="section-title">
+
+        <span>01</span>
+
+        <div>
+            <h2>Préparer ma rentrée</h2>
+
+            <p>
+                Tout ce qu'il faut pour commencer
+                l'année scolaire du bon pied.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="cards">
+
+        <div class="card">
+
+            <div class="card-icon">
+                🎒
+            </div>
+
+            <h3>
+                Mon cartable
+            </h3>
+
+            <p>
+                Préparez votre sac et vérifiez
+                que vous avez tout le nécessaire.
+            </p>
+
+            <button onclick="showChecklist()">
+                Voir la checklist →
+            </button>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">
+                ✏️
+            </div>
+
+            <h3>
+                Fournitures scolaires
+            </h3>
+
+            <p>
+                Cahiers, stylos, règles,
+                calculatrice et matériel scolaire.
+            </p>
+
+            <button onclick="showSupplies()">
+                Voir les fournitures →
+            </button>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">
+                🗂️
+            </div>
+
+            <h3>
+                Organisation
+            </h3>
+
+            <p>
+                Organisez vos cahiers, votre bureau
+                et votre espace de travail.
+            </p>
+
+            <button onclick="showOrganization()">
+                Mes conseils →
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CALENDRIER ================= -->
+
+<section class="calendar-section" id="calendrier">
+
+    <div class="section-title light">
+
+        <span>02</span>
+
+        <div>
+            <h2>Calendrier scolaire</h2>
+
+            <p>
+                Les moments importants de votre année.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="calendar-grid">
+
+        <div class="calendar-item">
+
+            <div class="calendar-icon">
+                🎒
+            </div>
+
+            <h3>
+                Rentrée scolaire
+            </h3>
+
+            <p>
+                2026–2027
+            </p>
+
+        </div>
+
+
+        <div class="calendar-item">
+
+            <div class="calendar-icon">
+                🏖️
+            </div>
+
+            <h3>
+                Vacances
+            </h3>
+
+            <p>
+                Consultez les périodes
+                de vacances scolaires.
+            </p>
+
+        </div>
+
+
+        <div class="calendar-item">
+
+            <div class="calendar-icon">
+                📝
+            </div>
+
+            <h3>
+                Examens
+            </h3>
+
+            <p>
+                Préparez vos contrôles
+                et examens à l'avance.
+            </p>
+
+        </div>
+
+
+        <div class="calendar-item">
+
+            <div class="calendar-icon">
+                🏁
+            </div>
+
+            <h3>
+                Fin de l'année
+            </h3>
+
+            <p>
+                Une année de travail
+                et de réussite.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= REVISION ================= -->
+
+<section class="section" id="revision">
+
+    <div class="section-title">
+
+        <span>03</span>
+
+        <div>
+            <h2>Révision</h2>
+
+            <p>
+                Choisissez une matière et commencez
+                à vous entraîner.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="subjects">
+
+        <button onclick="startQuiz('Français')">
+            🇫🇷
+            <strong>Français</strong>
+            <span>Réviser</span>
+        </button>
+
+
+        <button onclick="startQuiz('Mathématiques')">
+            📐
+            <strong>Mathématiques</strong>
+            <span>Réviser</span>
+        </button>
+
+
+        <button onclick="startQuiz('Sciences')">
+            🧪
+            <strong>Sciences</strong>
+            <span>Réviser</span>
+        </button>
+
+
+        <button onclick="startQuiz('Histoire-Géographie')">
+            🌍
+            <strong>Histoire-Géographie</strong>
+            <span>Réviser</span>
+        </button>
+
+
+        <button onclick="startQuiz('Arabe')">
+            🇲🇦
+            <strong>Arabe</strong>
+            <span>Réviser</span>
+        </button>
+
+
+        <button onclick="startQuiz('Anglais')">
+            🇬🇧
+            <strong>Anglais</strong>
+            <span>Réviser</span>
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= OBJECTIFS ================= -->
+
+<section class="objectives-section" id="objectifs">
+
+    <div class="section-title">
+
+        <span>04</span>
+
+        <div>
+            <h2>Mes objectifs 2026–2027</h2>
+
+            <p>
+                Chaque petit effort vous rapproche
+                de votre réussite.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="goal-container">
+
+        <div class="goal-input">
+
+            <input
+                type="text"
+                id="goalInput"
+                placeholder="Écrivez votre objectif..."
+            >
+
+            <button onclick="addGoal()">
+                + Ajouter
+            </button>
+
+        </div>
+
+
+        <div id="goalList" class="goal-list">
+
+            <div class="goal">
+
+                <div>
+                    <strong>
+                        📚 Améliorer mes notes
+                    </strong>
+
+                    <div class="progress">
+                        <div style="width:40%"></div>
+                    </div>
+                </div>
+
+                <span>40%</span>
+
+            </div>
+
+
+            <div class="goal">
+
+                <div>
+                    <strong>
+                        📖 Lire davantage
+                    </strong>
+
+                    <div class="progress">
+                        <div style="width:25%"></div>
+                    </div>
+                </div>
+
+                <span>25%</span>
+
+            </div>
+
+
+            <div class="goal">
+
+                <div>
+                    <strong>
+                        💻 Apprendre une nouvelle compétence
+                    </strong>
+
+                    <div class="progress">
+                        <div style="width:15%"></div>
+                    </div>
+                </div>
+
+                <span>15%</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONSEILS ================= -->
+
+<section class="tips-section" id="conseils">
+
+    <div class="section-title light">
+
+        <span>05</span>
+
+        <div>
+            <h2>Conseils pour réussir</h2>
+
+            <p>
+                De bonnes habitudes pour une excellente année.
+            </p>
+        </div>
+
+    </div>
+
+
+    <div class="tips">
+
+        <div class="tip">
+            <span>01</span>
+            <h3>Organisez votre temps</h3>
+            <p>
+                Préparez un emploi du temps
+                réaliste et respectez-le.
+            </p>
+        </div>
+
+
+        <div class="tip">
+            <span>02</span>
+            <h3>Révisez régulièrement</h3>
+            <p>
+                Quelques minutes chaque jour
+                sont plus efficaces qu'une longue session.
+            </p>
+        </div>
+
+
+        <div class="tip">
+            <span>03</span>
+            <h3>Dormez suffisamment</h3>
+            <p>
+                Un bon sommeil vous aide à rester
+                concentré pendant les cours.
+            </p>
+        </div>
+
+
+        <div class="tip">
+            <span>04</span>
+            <h3>Posez des questions</h3>
+            <p>
+                N'hésitez jamais à demander
+                des explications à vos enseignants.
+            </p>
+        </div>
+
+
+        <div class="tip">
+            <span>05</span>
+            <h3>Gardez votre motivation</h3>
+            <p>
+                Chaque petit progrès compte.
+            </p>
+        </div>
+
+
+        <div class="tip">
+            <span>06</span>
+            <h3>Croyez en vous</h3>
+            <p>
+                Travaillez avec confiance
+                et persévérance.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+
+<section class="cta">
+
+    <div>
+
+        <span>🇲🇦</span>
+
+        <h2>
+            Prêt pour une nouvelle année ?
+        </h2>
+
+        <p>
+            Commencez dès maintenant à préparer
+            votre rentrée scolaire 2026–2027.
+        </p>
+
+        <button
+            class="main-btn"
+            onclick="scrollToSection('preparer')"
+        >
+            🚀 Commencer ma rentrée
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+            <h2>
+                🇲🇦 Rentrée Scolaire
+            </h2>
+
+            <p>
+                2026–2027
+            </p>
+        </div>
+
+
+        <div>
+            <h3>
+                Navigation
+            </h3>
+
+            <a href="#accueil">Accueil</a>
+            <a href="#preparer">Préparer ma rentrée</a>
+            <a href="#calendrier">Calendrier scolaire</a>
+            <a href="#revision">Révision</a>
+        </div>
+
+
+        <div>
+            <h3>
+                Objectifs
+            </h3>
+
+            <a href="#objectifs">Mes objectifs</a>
+            <a href="#conseils">Conseils</a>
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            🇲🇦 Bonne rentrée à tous les élèves marocains !
+        </p>
+
+        <p>
+            © 2026–2027 — Rentrée Scolaire Maroc
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= MODAL ================= -->
+
+<div id="modal" class="modal">
+
+    <div class="modal-box">
+
+        <button
+            class="close"
+            onclick="closeModal()"
+        >
+            ×
+        </button>
+
+        <div id="modalContent"></div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
